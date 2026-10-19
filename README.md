@@ -1,0 +1,1 @@
+This project is an initiative to demonstrate how statistical techniques work for data analysis by investigating the labor optimization in tourism as well as using predictive modelling to forecast future daily operational flow. By collecting, organizing, analysing, and interpreting data information to uncover operational patterns, trends and insights. 
